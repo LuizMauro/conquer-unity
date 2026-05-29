@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb9eb56b32d6ec34aac25ae9f25ff33f, type: 3}
+  m_Name: ScatterSkill
+  m_EditorClassIdentifier: Assembly-CSharp::ConquerOnline.Data.SkillData
+  skillName: Scatter
+  description: Dispara 1 flecha para cada inimigo proximo (raio de 6 unidades).
+  icon: {fileID: 0}
+  skillType: 1
+  targetType: 3
+  cooldown: 0.5
+  manaCost: 0
+  damageMultiplier: 0.8
+  range: 10
+  areaRadius: 3
+  duration: 0
+  attackBuffMultiplier: 1.5
+  defenseBuffMultiplier: 1
+  unlockLevel: 1
+  effectPrefab: {fileID: 0}
+  projectilePrefab: {fileID: 0}
+  skillColor: {r: 0.3, g: 0.9, b: 0.3, a: 1}
+  castSound: {fileID: 0}
+  hitSound: {fileID: 0}

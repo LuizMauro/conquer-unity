@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 772059ea809a87842a4cb0414c19f4fc, type: 3}
+  m_Name: EagleData
+  m_EditorClassIdentifier: Assembly-CSharp::ConquerOnline.Data.EnemyData
+  enemyName: Aguia Imperial
+  icon: {fileID: 0}
+  maxHP: 55
+  attack: 14
+  defense: 3
+  moveSpeed: 5
+  attackRange: 2.5
+  attackSpeed: 1.2
+  behavior: 1
+  detectionRange: 10
+  patrolRadius: 6
+  chaseRange: 14
+  experienceReward: 40
+  dropTable:
+  - item: {fileID: 11400000, guid: b2ddb3aa90d43c8459438c173e0c9baf, type: 2}
+    dropChance: 0.4
+    minQuantity: 1
+    maxQuantity: 2
+  - item: {fileID: 11400000, guid: 908b28604a097734dae06e76f1b46945, type: 2}
+    dropChance: 0.7
+    minQuantity: 1
+    maxQuantity: 1
+  spriteColor: {r: 0.7, g: 0.6, b: 0.2, a: 1}
+  prefab: {fileID: 0}
+  deathEffectPrefab: {fileID: 0}
